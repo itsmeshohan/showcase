@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://itsmeshohan.online/sitemap.xml
+Sitemap: https://itsmeshohan.com/sitemap.xml
