@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mehedi Hasan – Computer Vision & Data Annotation Expert</title>
+
+    <meta name="description" content="Mehedi Hasan is a Bangladesh-based Computer Vision and Data Annotation Specialist with 7+ years of experience in AI training, image and video annotation, data quality assurance, and dataset preparation." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#05060f" />
+    <link rel="canonical" href="https://itsmeshohan.online/" />
+    <meta name="author" content="Mehedi Hasan" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mehedi Hasan – Computer Vision & Data Annotation Expert" />
+    <meta property="og:description" content="7+ years of experience in AI training, computer vision, and machine learning annotation." />
+    <meta property="og:image" content="https://itsmeshohan.online/images/banner.png" />
+    <meta property="og:image:alt" content="Mehedi Hasan – Computer Vision and Data Annotation Specialist" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:title" content="Mehedi Hasan – Computer Vision & Data Annotation Specialist" />
+    <meta name="twitter:description" content="7+ years of experience in computer vision, AI training data, and annotation quality assurance." />
+    <meta name="twitter:image" content="https://itsmeshohan.online/images/banner.png" />
+    <meta name="twitter:image:alt" content="Mehedi Hasan – Computer Vision and Data Annotation Specialist" />
+    <meta property="og:url" content="https://itsmeshohan.online/" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Brand icons, browser tabs, and installable app metadata -->
+    <link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="application-name" content="Mehedi Hasan Portfolio" />
+    <meta name="apple-mobile-web-app-title" content="Mehedi Portfolio" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Mehedi Hasan",
+      "url": "https://itsmeshohan.online/",
+      "jobTitle": "Computer Vision and Data Annotation Specialist",
+      "address": { "@type": "PostalAddress", "addressCountry": "BD" },
+      "sameAs": [
+        "https://www.upwork.com/freelancers/~01a31f73576e006eb0",
+        "https://linkedin.com/in/itsmeshohan"
+      ]
+    }
+    </script>
+</head>
+<body id="top">
+
+    <!-- Skip Link -->
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen" aria-hidden="true">
+        <div class="loading-content">
+            <div class="loading-pulse-ring"></div>
+            <div class="loading-pulse-ring loading-pulse-ring--delay"></div>
+            <div class="loading-pulse-ring loading-pulse-ring--delay2"></div>
+            <div class="loading-core"></div>
+            <p class="loading-text">Welcome to My Portfolio<span class="loading-dots"></span></p>
+        </div>
+    </div>
+
+    <!-- Neural Network Canvas Background -->
+    <canvas id="neuralCanvas" aria-hidden="true"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+    <div class="custom-cursor-dot" id="customCursorDot" aria-hidden="true"></div>
+
+    <!-- Mouse Spotlight -->
+    <div class="mouse-spotlight" id="mouseSpotlight" aria-hidden="true"></div>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="#top" class="logo" aria-label="Mehedi Hasan – Home"><img src="images/logo.svg" alt="Mehedi" width="48" height="48"></a>
+                <button class="hamburger" id="hamburger" type="button"
+                        aria-label="Toggle navigation"
+                        aria-expanded="false"
+                        aria-controls="navLinks">
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                    <span aria-hidden="true"></span>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#tools">Tools</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li class="install-app-item">
+                        <button class="install-app-btn" id="installAppButton" type="button">
+                            <i class="fas fa-download" aria-hidden="true"></i>
+                            <span>Install App</span>
+                        </button>
+                    </li>
+                    <li>
+                        <a href="#contact" class="contact-btn">
+                            Contact <i class="fas fa-angle-right" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- ========== HERO ========== -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="eyebrow">Computer Vision · AI Training Data · Quality Assurance</p>
+                    <h1>Powering AI with Quality Data<span>Computer Vision & AI Data Annotation Specialist</span></h1>
+                    <p class="subtitle">
+                        <i class="fas fa-circle-check" aria-hidden="true"></i>
+                        7+ Years of Experience
+                    </p>
+                    <p>Delivering accurate AI training data and quality-assured datasets for machine learning and computer vision.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn-primary-custom">
+                            Let's Work Together <i class="fas fa-angle-right" aria-hidden="true"></i>
+                        </a>
+                        <a href="#portfolio" class="watch-link">
+                            <span class="play-icon" aria-hidden="true"><i class="fas fa-briefcase"></i></span>
+                            View My Work
+                        </a>
+                    </div>
+                    <a href="https://www.upwork.com/freelancers/~01a31f73576e006eb0"
+                       class="hero-upwork-link" target="_blank" rel="noopener noreferrer">
+                        <span class="upwork-link-icon"><i class="fab fa-upwork" aria-hidden="true"></i></span>
+                        <span>Available for freelance projects on <strong>Upwork</strong></span>
+                        <i class="fas fa-arrow-up-right-from-square upwork-external" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <div class="hero-image hero-vision-portrait">
+                    <div class="hero-portrait-frame">
+                        <img src="images/hero.png"
+                             alt="Mehedi Hasan – Computer Vision and Data Annotation Specialist"
+                             class="hero-avatar"
+                             width="640" height="800"
+                             fetchpriority="high" decoding="async" />
+
+                    </div>
+                </div>
+            </div>
+            <a class="hero-scroll-hint" href="#about" aria-label="Scroll down to learn more">
+                <span class="hero-scroll-text">SCROLL FOR MORE</span>
+                <span class="hero-scroll-mouse" aria-hidden="true"><span class="hero-scroll-wheel"></span></span>
+            </a>
+        </section>
+
+        <!-- ========== ABOUT ========== -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image-wrap">
+                        <img src="images/banner.png"
+                             alt="Portrait of Mehedi Hasan"
+                             class="about-avatar"
+                             width="600" height="600"
+                             loading="lazy" decoding="async" />
+                        <div class="about-badge">
+                            <div class="number">7<sup>+</sup></div>
+                            <div class="label">Years of Experience</div>
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <p class="eyebrow">About Me</p>
+                        <h2>Hello, I'm Mehedi Hasan.</h2>
+                        <p>I'm a Top Rated Plus Data Annotation Specialist on Upwork from Bangladesh, with 7+ years of experience in AI training, computer vision, and machine learning annotation. I've completed 35+ projects for 10+ global clients, delivering high-quality image, video, and text annotation with a strong focus on accuracy, efficiency, and client satisfaction.</p>
+                        <h3>My Mission</h3>
+                        <p>To deliver precise, reliable, and high-quality AI training data that helps businesses develop smarter and more dependable machine learning models.</p>
+                        <h3>My Vision</h3>
+                        <p>To contribute to the future of artificial intelligence by helping build better AI systems through accurate, consistent, and well-structured data.</p>
+                        <a href="#contact" class="read-more-link">
+                            Get in Touch <i class="fas fa-angle-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="stats">
+                    <div class="stats-grid">
+                        <div class="stats-item">
+                            <div class="value">35<sup>+</sup></div>
+                            <span class="label">Projects Completed</span>
+                            <span class="sub">Successfully Delivered</span>
+                        </div>
+                        <div class="stats-item">
+                            <div class="value">10<sup>+</sup></div>
+                            <span class="label">Global Clients</span>
+                            <span class="sub">Happy and Valuable Clients</span>
+                        </div>
+                        <div class="stats-item">
+                            <div class="value">7<sup>+</sup></div>
+                            <span class="label">Years of Experience</span>
+                            <span class="sub">Expertise in AI Training</span>
+                        </div>
+                        <div class="stats-item">
+                            <div class="value"><i class="fas fa-check-double" aria-hidden="true"></i></div>
+                            <span class="label">Quality Assurance</span>
+                            <span class="sub">Careful review and validation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== WORK EXPERIENCE ========== -->
+        <section class="experience" id="experience">
+            <div class="container">
+                <div class="section-title">
+                    <p class="eyebrow">Professional Background</p>
+                    <h2>Work Experience</h2>
+                    <p>Remote experience supporting AI, computer vision, and utility infrastructure projects.</p>
+                </div>
+                <div class="experience-timeline">
+                    <article class="experience-item">
+                        <div class="experience-marker" aria-hidden="true"></div>
+                        <div class="experience-card">
+                            <div class="experience-meta">
+                                <span class="experience-date">Aug 2023 – Present</span>
+                                <span class="experience-type">Remote · Full-Time</span>
+                            </div>
+                            <h3>Fast Forward</h3>
+                            <p>Worked on quality control and validation of inspection data for Fast Forward, ensuring accuracy of automated line patrol, thermal inspection outputs, and utility infrastructure annotations to support efficient maintenance and decision-making.</p>
+                        </div>
+                    </article>
+                    <article class="experience-item">
+                        <div class="experience-marker" aria-hidden="true"></div>
+                        <div class="experience-card">
+                            <div class="experience-meta">
+                                <span class="experience-date">Nov 2023 – Present</span>
+                                <span class="experience-type">Remote</span>
+                            </div>
+                            <h3>Sparrow ML</h3>
+                            <p>Utility infrastructure data annotation project involving precise labeling of utility poles, street lights, fire hydrants, and manhole covers using CVAT for AI and computer vision model training.</p>
+                        </div>
+                    </article>
+                    <article class="experience-item">
+                        <div class="experience-marker" aria-hidden="true"></div>
+                        <div class="experience-card">
+                            <div class="experience-meta">
+                                <span class="experience-date">Dec 2024 – Mar 2025</span>
+                                <span class="experience-type">Remote</span>
+                            </div>
+                            <h3>Traffic Data Group</h3>
+                            <p>Accident video annotation project involving precise time-segment labeling of accident events. Accident moments were accurately identified and annotated using Label Studio along with a custom-built annotation platform, ensuring high accuracy and consistency for AI training and analysis.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SERVICES ========== -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Powering smarter AI with premium quality data annotation.</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="icon" aria-hidden="true"><i class="fas fa-image"></i></div>
+                        <h3>Image Annotation</h3>
+                        <p>High-quality bounding box, polygon, segmentation, and keypoint labeling for computer vision models.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon" aria-hidden="true"><i class="fas fa-video"></i></div>
+                        <h3>Video Annotation</h3>
+                        <p>Frame-by-frame object tracking and video labeling for autonomous systems and AI applications.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon" aria-hidden="true"><i class="fas fa-file-alt"></i></div>
+                        <h3>Text Annotation (NLP)</h3>
+                        <p>Text classification, sentiment labeling, entity tagging, and NLP dataset preparation.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon" aria-hidden="true"><i class="fas fa-check-double"></i></div>
+                        <h3>Data Quality Assurance</h3>
+                        <p>Strict quality control to ensure accurate, clean, and production-ready datasets.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon" aria-hidden="true"><i class="fas fa-database"></i></div>
+                        <h3>AI Dataset Preparation</h3>
+                        <p>Organizing, structuring, and formatting datasets for machine learning training pipelines.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon" aria-hidden="true"><i class="fas fa-tools"></i></div>
+                        <h3>Annotation Tools Expertise</h3>
+                        <p>Highly experienced with CVAT, Labelbox, Supervisely, Label Studio, V7, Roboflow, SuperAnnotate, and more.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TOOLS ========== -->
+        <section class="tools" id="tools">
+            <div class="container">
+                <h2>Industry-Leading Tools I Work With</h2>
+                <p>Annotation platforms used across data labeling and quality workflows.</p>
+                <div class="tools-grid">
+                    <span class="tool-item">CVAT</span>
+                    <span class="tool-item">Labelbox</span>
+                    <span class="tool-item">Supervisely</span>
+                    <span class="tool-item">Label Studio</span>
+                    <span class="tool-item">V7 Darwin</span>
+                    <span class="tool-item">Roboflow</span>
+                    <span class="tool-item">Encord</span>
+                    <span class="tool-item">SuperAnnotate</span>
+                    <br>
+                    <span class="tool-item">Custom Data Annotation Platform</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PORTFOLIO ========== -->
+        <section class="portfolio" id="portfolio">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Project Showcase</h2>
+                    <p>A selection of annotation and data quality work across different use cases.</p>
+                </div>
+                <div class="portfolio-grid">
+                    <article class="portfolio-card">
+                        <div class="thumb">
+                            <img src="images/s1.png"
+                                 alt="Sports Player Annotation" width="600" height="400"
+                                 loading="lazy" decoding="async" />
+                        </div>
+                        <div class="body">
+                            <h3>Sports Player Annotation</h3>
+                            <p>Player and ball bounding box annotation using CVAT for sports AI training datasets.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="thumb">
+                            <img src="images/s2.png"
+                                 alt="Fruit Segmentation" width="600" height="400"
+                                 loading="lazy" decoding="async" />
+                        </div>
+                        <div class="body">
+                            <h3>Fruit Segmentation</h3>
+                            <p>Polygon-based fruit annotation using Label Studio for AI datasets.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="thumb">
+                            <img src="images/s3.png"
+                                 alt="Utility Pole Location Mapping" width="600" height="400"
+                                 loading="lazy" decoding="async" />
+                        </div>
+                        <div class="body">
+                            <h3>Utility Pole Location Mapping</h3>
+                            <p>Quality control and validation of utility pole locations for Fast Forward's infrastructure projects.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="thumb">
+                            <img src="images/s4.png"
+                                 alt="Thermal Infrastructure Inspection" width="600" height="400"
+                                 loading="lazy" decoding="async" />
+                        </div>
+                        <div class="body">
+                            <h3>Thermal Infrastructure Inspection</h3>
+                            <p>Annotated thermal imagery using CVAT to identify heat signatures in utility infrastructure.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="thumb">
+                            <img src="images/s5.png"
+                                 alt="Leaf Disease Detection" width="600" height="400"
+                                 loading="lazy" decoding="async" />
+                        </div>
+                        <div class="body">
+                            <h3>Leaf Disease Detection</h3>
+                            <p>Identifying diseased leaf areas with bounding boxes in Labelbox for plant disease detection.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="thumb">
+                            <img src="images/s6.png"
+                                 alt="Advanced Skeleton Annotation" width="600" height="400"
+                                 loading="lazy" decoding="async" />
+                        </div>
+                        <div class="body">
+                            <h3>Advanced Skeleton Annotation</h3>
+                            <p>Keypoint labeling for human pose estimation using CVAT's skeleton annotation tools.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="thumb">
+                            <img src="images/s7.png"
+                                 alt="Roof Face Labeling" width="600" height="400"
+                                 loading="lazy" decoding="async" />
+                        </div>
+                        <div class="body">
+                            <h3>Roof Face Labeling</h3>
+                            <p>Using CVAT's polygon tool to annotate roof faces on aerial imagery for AI-powered inspection.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="thumb">
+                            <img src="images/s8.png"
+                                 alt="Sentinel Ag Annotation" width="600" height="400"
+                                 loading="lazy" decoding="async" />
+                        </div>
+                        <div class="body">
+                            <h3>Sentinel Ag Annotation</h3>
+                            <p>Satellite image segmentation using polygon annotations in Roboflow for geospatial AI datasets.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card">
+                        <div class="thumb">
+                            <img src="images/s9.png"
+                                 alt="Lawn Segmentation Annotation" width="600" height="400"
+                                 loading="lazy" decoding="async" />
+                        </div>
+                        <div class="body">
+                            <h3>Lawn Segmentation Annotation</h3>
+                            <p>Detailed pixel-level segmentation of grass, plants, and outdoor elements using SuperAnnotate.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="portfolio-more">
+                    <a href="https://www.upwork.com/freelancers/~01a31f73576e006eb0"
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn-outline-custom">
+                        <i class="fas fa-arrow-right" aria-hidden="true"></i> View More on Upwork
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TESTIMONIALS ========== -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-title">
+                    <h2>What Clients Say</h2>
+                    <p>Feedback shared by people I have worked with.</p>
+                </div>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <p class="quote">Thank you so much for all you and your team has done with and for Fast Forward! We appreciate you very much!!</p>
+                        <div class="author">
+                            <div class="avatar" aria-hidden="true">BS</div>
+                            <div>
+                                <div class="name">Brett Schutte</div>
+                                <div class="title">Thermographer, Fast Forward</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">Working with Mehedi is always a pleasure. He's professional, efficient, and incredibly detail-oriented.</p>
+                        <div class="author">
+                            <div class="avatar" aria-hidden="true">BC</div>
+                            <div>
+                                <div class="name">Ben Cook</div>
+                                <div class="title">CEO, Sparrow Computing</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">Mehedi delivers high-quality work on time, every time. His communication is clear and he goes above and beyond to make sure everything is perfect. Highly recommended!</p>
+                        <div class="author">
+                            <div class="avatar" aria-hidden="true">KH</div>
+                            <div>
+                                <div class="name">Kelsey Hock</div>
+                                <div class="title">Project Manager, ZestyAI</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="quote">An exceptional data annotation specialist. Mehedi's attention to detail and understanding of AI training requirements is outstanding.</p>
+                        <div class="author">
+                            <div class="avatar" aria-hidden="true">TD</div>
+                            <div>
+                                <div class="name">Traffic Data Group</div>
+                                <div class="title">Client</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CTA / CONTACT ========== -->
+        <section class="cta" id="contact">
+            <div class="container">
+                <h2>Looking for a reliable data annotation expert?</h2>
+                <p>I'm always open to discussing new ideas, creative projects, or opportunities to be part of your vision. Let's work together and build something impactful.</p>
+                <a href="mailto:smhgrd@gmail.com" class="btn-primary-custom">
+                    Get in Touch <i class="fas fa-angle-right" aria-hidden="true"></i>
+                </a>
+                <div class="contact-info">
+                    <a href="mailto:smhgrd@gmail.com">
+                        <i class="fas fa-envelope" aria-hidden="true"></i> smhgrd@gmail.com
+                    </a>
+                    <a href="https://wa.me/itsmeshohan" target="_blank" rel="noopener noreferrer" aria-label="Contact me on WhatsApp">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp
+                    </a>
+                    <a href="https://www.upwork.com/freelancers/~01a31f73576e006eb0"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-upwork" aria-hidden="true"></i> Upwork
+                    </a>
+                    <a href="https://linkedin.com/in/itsmeshohan"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <div class="footer-meta">
+                    <span class="footer-copyright">&copy; 2018–<span id="year">2026</span> Mehedi Hasan. All Rights Reserved.</span>
+                    <span class="footer-local-time" id="localTime" aria-label="Bangladesh local time">Local Time · --:-- --</span>
+                </div>
+                <div class="socials">
+                    <a href="https://www.upwork.com/freelancers/~01a31f73576e006eb0"
+                       target="_blank" rel="noopener noreferrer" aria-label="Upwork">
+                        <i class="fab fa-upwork" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://dribbble.com/itsmeshohan"
+                       target="_blank" rel="noopener noreferrer" aria-label="Dribbble">
+                        <i class="fab fa-dribbble" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://facebook.com/itsmeshohan"
+                       target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fab fa-facebook" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/itsmeshohan"
+                       target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+    <div class="install-toast" id="installToast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+    <script src="script.js" defer></script>
+</body>
+</html>
