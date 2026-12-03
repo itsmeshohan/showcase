@@ -86,13 +86,13 @@ My portfolio includes practical annotation projects across different industries 
 
 Explore my work and project examples:
 
-🌐 **Portfolio:** https://itsmeshohan.online/
+🌐 **Portfolio:** https://itsmeshohan.com/
 
 ---
 
 ## 🌐 Connect With Me
 
-- **Website:** https://itsmeshohan.online/
+- **Website:** https://itsmeshohan.com/
 - **GitHub:** https://github.com/itsmeshohan
 - **Upwork:** https://www.upwork.com/freelancers/~01a31f73576e006eb0
 - **LinkedIn:** https://linkedin.com/in/itsmeshohan
