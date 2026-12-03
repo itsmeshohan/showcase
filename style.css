@@ -156,7 +156,7 @@ button:focus-visible {
 }
 .navbar { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 50px; }
 .logo { display: inline-flex; align-items: center; flex: 0 0 auto; line-height: 1; }
-.logo img { display: block; width: 130px; height: auto; max-height: 34px; object-fit: contain; }
+.logo img { display: block; width: 34px; height: auto; max-height: 34px; object-fit: contain; }
 .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 30px); }
 .nav-links a {
   position: relative;
