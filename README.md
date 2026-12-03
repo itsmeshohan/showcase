@@ -1,51 +1,102 @@
-# 👋 Hi there, I'm Md. Mehedi Hasan
+# 👋 Hi, I'm Md. Mehedi Hasan
 
-**Data Annotation Expert | 7+ Years of Experience in AI/ML Data Readiness**
+### Computer Vision & Data Annotation Specialist | 7+ Years of Experience
 
-I specialize in transforming raw data into high-quality training datasets. With over **7 years of experience**, I provide precise and reliable data labeling services that help machine learning models achieve better performance.
+I'm a Bangladesh-based **Computer Vision and Data Annotation Specialist** with over **7 years of experience** supporting AI training and machine learning projects. I specialize in transforming raw image, video, and text data into accurate, high-quality datasets that help build and improve AI and computer vision models.
 
----
-
-## 🛠 Skills & Expertise
-
-### 🔹 Data Annotation
-- Image, Video, Text, and Audio labeling
-
-### 🔹 Annotation Types
-- Bounding Boxes  
-- Polygons  
-- Key-point Labeling  
-- Semantic Segmentation  
-- Sentiment Analysis  
-
-### 🔹 Quality Control
-- Rigorous validation process  
-- High attention to detail  
-- Consistent accuracy checking  
-
-### 🔹 Tools & Platforms
-Expert in industry-standard annotation tools:
-- CVAT  
-- LabelImg  
-- Label Studio  
-- Supervisely  
-- Roboflow  
-- Other professional annotation platforms  
+As a **Top Rated Plus Data Annotation Specialist on Upwork**, I've completed **35+ projects for 10+ global clients**, focusing on annotation accuracy, data quality assurance, and reliable project delivery.
 
 ---
 
-## 📈 Professional Experience
-- 7+ years of experience supporting AI teams worldwide  
-- Maintained **99%+ accuracy** across large-scale annotation projects  
-- Strong expertise in managing complex annotation workflows  
-- Delivered high-quality datasets for computer vision and NLP projects  
+## 🛠️ Skills & Expertise
+
+### Data Annotation Services
+- Image Annotation
+- Video Annotation
+- Text Annotation (NLP)
+- Object Detection
+- Image Segmentation
+- Keypoint & Skeleton Annotation
+- Object Tracking
+- Data Quality Assurance
+- AI Dataset Preparation
+
+### Annotation Techniques
+- Bounding Box Annotation
+- Polygon Annotation
+- Semantic Segmentation
+- Instance Segmentation
+- Keypoint Labeling
+- Time-Based Video Annotation
+- Text Classification
+- Sentiment Analysis
+
+### Industry Experience
+- Computer Vision & AI Training Data
+- Utility Infrastructure Annotation
+- Thermal Image Inspection
+- Aerial & Satellite Image Annotation
+- Traffic & Accident Video Annotation
+- Human Pose Estimation
+- Geospatial Image Annotation
+
+---
+
+## 🧰 Tools & Platforms
+
+Experienced in working with professional data annotation and AI dataset management platforms:
+
+- CVAT
+- Labelbox
+- Supervisely
+- Label Studio
+- V7 Darwin
+- Roboflow
+- Encord
+- SuperAnnotate
+- Custom Data Annotation Platforms
+
+---
+
+## 💼 Professional Experience
+
+- **7+ years** of experience in data annotation and AI training projects.
+- **35+ projects** successfully completed.
+- Worked with **10+ global clients**.
+- Experience supporting remote AI and computer vision teams.
+- Quality control and validation of utility infrastructure inspection data.
+- Annotation of image, video, and text datasets for machine learning applications.
+- Experience with complex annotation workflows and custom-built tools.
+
+---
+
+## 🖼️ Portfolio & Project Showcase
+
+My portfolio includes practical annotation projects across different industries and use cases, such as:
+
+- Sports Player Annotation
+- Fruit Segmentation
+- Utility Pole Location Mapping
+- Thermal Infrastructure Inspection
+- Leaf Disease Detection
+- Human Pose & Skeleton Annotation
+- Roof Face Labeling
+- Satellite Image Segmentation
+- Lawn Segmentation Annotation
+
+Explore my work and project examples:
+
+🌐 **Portfolio:** https://itsmeshohan.online/
 
 ---
 
 ## 🌐 Connect With Me
-- GitHub: https://github.com/itsmeshohan 
-- Portfolio: https://itsmeshohan.github.io/showcase 
-- Upwork: https://www.upwork.com/fl/itsmeshohan
+
+- **Website:** https://itsmeshohan.online/
+- **GitHub:** https://github.com/itsmeshohan
+- **Upwork:** https://www.upwork.com/freelancers/~01a31f73576e006eb0
+- **LinkedIn:** https://linkedin.com/in/itsmeshohan
+
 ---
 
-⭐ If you find my work helpful, feel free to star this repository!
+⭐ Thanks for visiting! Feel free to explore my work and connect with me for data annotation, computer vision, and AI training data projects.
