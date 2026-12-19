@@ -4,7 +4,7 @@
 
 I'm a Bangladesh-based **Computer Vision and Data Annotation Specialist** with over **7 years of experience** supporting AI training and machine learning projects. I specialize in transforming raw image, video, and text data into accurate, high-quality datasets that help build and improve AI and computer vision models.
 
-As a **Top Rated Plus Data Annotation Specialist on Upwork**, I've completed **35+ projects for 10+ global clients**, focusing on annotation accuracy, data quality assurance, and reliable project delivery.
+As a **Top Rated Plus Data Annotation Specialist on Upwork**, I've completed **35+ projects for 15+ global clients**, focusing on annotation accuracy, data quality assurance, and reliable project delivery.
 
 ---
 
@@ -62,7 +62,7 @@ Experienced in working with professional data annotation and AI dataset manageme
 
 - **7+ years** of experience in data annotation and AI training projects.
 - **35+ projects** successfully completed.
-- Worked with **10+ global clients**.
+- Worked with **15+ global clients**.
 - Experience supporting remote AI and computer vision teams.
 - Quality control and validation of utility infrastructure inspection data.
 - Annotation of image, video, and text datasets for machine learning applications.
